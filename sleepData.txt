@@ -1,0 +1,155 @@
+Sep 1: wake-9:03 nap rewake-11:53 ,sleep-4:05. Interference with next cycle- gaming
+
+Sep 2: wake-9:09 nap rewake-12:34 ,sleep-1:40. Interference with next cycle- Night reading
+
+Sep 3: wake-9:01 ,sleep-22:20. Interference with next cycle-jetlag
+
+Sep 4: wake-3:13 ,sleep-1:00, Interference with next cycle-partying
+
+Sep 5: wake-5:30 sleep-3:00, Interference with next cycle-night reading
+
+Sep 6: wake-9:25 ,sleep:3:33, Interference with next cycle-homework
+
+Sep 7: wake-10:36 ,sleep-4:30, Interference with next cycle- partying
+
+Sep 8: wake-10:30 ,sleep-4:40, Interference with next cycle-internet
+
+Sep 9: wake-10:24 ,sleep-3:10, Interference with next cycle-homework
+
+Sep 10: wake-10:30 ,sleep-3:50 , Interference with next cycle-gaming
+
+Sep 11: wake-8:00 ,sleep-3:30, Interference with next cycle-homework
+
+Sep 12: wake-10:10 ,sleep-6:00, Interference with next cycle-internet
+
+Sep 13: wake-13:01 ,sleep-4:40, Interference with next cycle-night reading
+
+Sep 14: wake-9:20 ,sleep-3:30 , Interference with next cycle-night reading
+
+Sep 15: wake-10:00 ,sleep-5:30 , Interference with next cycle- reading
+
+Sep 16: wake-11:23 ,sleep-4:30 , Interference with next cycle- internet
+
+Sep 17: wake-10:56 ,sleep-2:30, Interference with next cycle- reading
+
+Sep 18: wake-8:30 ,sleep- 12:15 , Interference with next cycle-non
+
+Sep 19: wake-7:30 ,sleep-2:20 , Interference with next cycle-reading
+
+Sep 20: wake-8:15 ,sleep-4:10 , Interference with next cycle-internet
+
+Sep 21: wake-10:15 ,sleep-3:16, Interference with next cycle-gaming
+
+Sep 22: wake-10:55 ,sleep-5:09 , Interference with next cycle-reading
+
+Sep 23: wake-11:15 ,sleep-4:30 , Interference with next cycle-internet 
+
+Sep 24: wake-10:15 ,sleep-3:30 , Interference with next cycle-reading
+
+Sep 25: wake-8:30 ,sleep-5:00, Interference with next cycle-reading
+
+Sep 26: wake-10:30 ,sleep-4:48, Interference with next cycle-reading
+
+Sep 27: wake-10:30 ,sleep-4:40, Interference with next cycle-reading
+
+Sep 28: wake-10:30 ,sleep-5:10, Interference with next cycle-internet
+
+Sep 29: wake-10:30 ,sleep-3:30 , Interference with next cycle-reading
+
+Sep 30: wake-11:30 ,sleep-3:30 , Interference with next cycle-reading
+
+Oct 1: wake-11:00 ,sleep-5:00 , Interference with next cycle-reading
+
+Oct 2: wake-8:30 ,sleep- 3:00, Interference with next cycle-reading
+
+Oct 3: wake-11:30 ,sleep- 12:30, Interference with next cycle-na
+
+Oct 4: wake-5:30, sleep: 5:00, Interference with next cycle-internet
+
+Oct 5: wake-8:00 ,sleep-12:30, Interference with next cycle-na
+
+Oct 6: wake-8:00 ,sleep-2:00, Interference with next cycle-movies
+
+Oct 7: wake-6:00 ,sleep-1:30, Interference with next cycle-internet 
+
+Oct 8: wake-4:30 ,sleep-2:30 , Interference with next cycle-gaming
+
+Oct 9: wake-4:30, sleep-5:00 , Interference with next cycle-gaming
+
+Oct 10: wake-10:00 ,sleep-3:00 , Interference with next cycle-internet
+
+Oct 11: wake-10:30 ,sleep-2:00, Interference with next cycle-none
+
+Oct 12: wake-5:10 ,sleep-12:30, Interference with next cycle-none
+
+Oct 13: wake-8:00 ,sleep-6:00, Interference with next cycle-homework 
+
+Oct 14: wake-12:35 ,sleep-5:00, Interference with next cycle-homework 
+
+Oct 15: wake-11:00 ,sleep-4:00, Interference with next cycle-homework 
+
+Oct 16: wake-12:10 ,sleep-1:00, Interference with next cycle-homework 
+
+Oct 17: wake-8:00 ,sleep-12:00, Interference with next cycle-none 
+
+Oct 18: wake-7:00 ,sleep-2:00, Interference with next cycle-homework 
+
+Oct 19: wake-9:00 ,sleep-4:00, Interference with next cycle-homework
+
+Oct 20: wake-9:00 ,sleep-2:00, Interference with next cycle-gaming
+
+Oct 21: wake-7:00 ,sleep-12:00, Interference with next cycle-none
+
+Oct 22: wake-6:00 ,sleep-3:00, Interference with next cycle-reading
+
+Oct 23: wake-6:00 ,sleep-3:00, Interference with next cycle-reading
+
+Oct 24: wake-10:00 ,sleep-5:40, Interference with next cycle-reading
+
+Oct 25: wake-1:00 ,sleep-4:20, Interference with next cycle-reading
+
+Oct 26: wake-10:30 ,sleep-2:20, Interference with next cycle-reading
+
+Oct 27: wake-6:00 ,sleep-3:40, Interference with next cycle-reading
+
+Oct 28: wake-12:00 ,sleep-3:40, Interference with next cycle-reading
+
+Oct 29: wake-11:20 ,sleep-3:40, Interference with next cycle-reading
+
+Oct 30: wake-7:00 ,sleep-3:40, Interference with next cycle-reading
+
+Oct 31: wake-12:00 ,sleep-2:40, Interference with next cycle-gaming
+
+Nov 1: wake-8:14 ,sleep-5:00, Interference with next cycle-partying
+
+Nov 2: wake-12:24 ,sleep-6:00, Interference with next cycle-gaming
+
+Nov 3: wake-12:25 ,sleep-5:00, Interference with next cycle-gaming
+
+Nov 4: wake-10:17 ,sleep-5:00, Interference with next cycle-gaming
+
+Nov 5: wake-11:00 ,sleep-5:30, Interference with next cycle-reading
+
+Nov 6: wake-8:17 ,sleep-5:30, Interference with next cycle-gaming
+
+Nov 7: wake-11:11 ,sleep-5:00, Interference with next cycle-gaming
+
+Nov 8: wake-9:34 ,sleep-4:00, Interference with next cycle-gaming
+
+Nov 9: wake-8:03 ,sleep-5:00, Interference with next cycle-gaming
+
+Nov 10: wake-9:37 ,sleep-5:00, Interference with next cycle-gaming
+
+Nov 11: wake-12:00 ,sleep-5:00, Interference with next cycle-gaming
+
+Nov 12: wake-8:17 ,sleep-3:00, Interference with next cycle-gaming
+
+Nov 13: wake-12:00 ,sleep-7:30, Interference with next cycle-reading
+
+Nov 14: wake-8:17 ,sleep-5:30, Interference with next cycle-gaming
+
+Nov 15: wake-11:30 ,sleep-5:00, Interference with next cycle-internet
+
+Nov 16: wake-9:34 ,sleep-4:00, Interference with next cycle-reading
+
+Nov 17: wake-8:03 ,sleep-5:00, Interference with next cycle-gaming
